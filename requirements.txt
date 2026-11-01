@@ -1,0 +1,3 @@
+# Install with:  python -m pip install -r requirements.txt
+coppeliasim-zmqremoteapi-client>=2.0.4   # Python <-> CoppeliaSim (ZMQ remote API); pulls in pyzmq and cbor
+numpy>=2.0
