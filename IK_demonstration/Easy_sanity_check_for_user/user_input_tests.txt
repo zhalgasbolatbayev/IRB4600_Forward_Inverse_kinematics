@@ -1,0 +1,11 @@
+Test 1:
+0, 0, -1,  0, 1, 0,  1, 0, 0,  2, 0, 1
+description: moved along x and slightly lifted
+
+Test 2:
+0, 0, -1,  -1, 0, 0,  0, 1, 0,  0, 2, 1
+description: points towards us, positive y, and slightly lifted upwards
+
+Test 3:
+0, 0, -1,  1, 0, 0,  0, -1, 0,  0, -2, 1
+description: faced away from us and lifted slightly

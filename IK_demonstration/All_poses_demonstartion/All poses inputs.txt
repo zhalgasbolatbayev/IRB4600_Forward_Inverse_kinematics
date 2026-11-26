@@ -1,0 +1,11 @@
+8 reachable - 1 m forward, 1 m left, 2 m high, hand pointing UP
+1, 0, 0,  0, 1, 0,  0, 0, 1,  1, 1, 2
+
+6 reachable - 2 m forward, 0.5 m left, 1 m high, hand pointing DOWN
+1, 0, 0,  0, -1, 0,  0, 0, -1,  2, 0.5, 1
+
+4 reachable - 1 m forward, 1.5 m high, hand pointing DOWN
+1, 0, 0,  0, -1, 0,  0, 0, -1,  1, 0, 1.5
+
+2 reachable - 1 m forward, 2 m high, hand pointing DOWN
+1, 0, 0,  0, -1, 0,  0, 0, -1,  1, 0, 2
